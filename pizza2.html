@@ -1,0 +1,260 @@
+<!Doctype HTML>
+<html>
+<head> 
+    <title> The Pizza </title>
+    <script src="https://kit.fontawesome.com/84dd59ebf1.js" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">   
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+ <meta name="description" content="Big sale of pizza hut">    
+<meta name="keywords" content="pizza, sale, offers, food ">   
+<link rel="stylesheet" href="pizza2.css"> 
+</head>
+    <body>
+<h2><i class="fa-solid fa-pizza-slice"></i> Our Special Pizzas</h2>
+
+<div class="pizza-box">
+  <div class="pizza-header">
+    <h3>Margherita Pizza</h3>
+    <i class="fa-solid fa-circle-info toggle-icon"></i>
+  </div>
+  <div class="pizza-details">
+    <p><b>Ingredients:</b> Tomato sauce, Mozzarella cheese, Basil</p>
+    <p><b>Add-ons:</b></p>
+    <ul>
+      <li>Extra cheese - Rs.200</li>
+      <li>Olives - Rs.100</li>
+      <li>Mushrooms - Rs.150</li>
+    </ul>
+    <button>Order Now</button>
+  </div>
+</div>
+
+<div class="pizza-box">
+  <div class="pizza-header">
+    <h3>Pepperoni Pizza</h3>
+    <i class="fa-solid fa-circle-info toggle-icon"></i>
+  </div>
+  <div class="pizza-details">
+    <p><b>Ingredients:</b> Tomato sauce, Mozzarella cheese, Pepperoni</p>
+    <p><b>Add-ons:</b></p>
+    <ul>
+      <li>Extra cheese - Rs.200</li>
+      <li>Jalapeños - Rs.100</li>
+      <li>Bacon - Rs.200</li>
+    </ul>
+    <button>Order Now</button>
+  </div>
+</div>
+</body>
+</html>
+
+
+<section id="menu" class="menu-section">
+        <h2>Our Special Pizzas</h2>
+        <div class="pizza-item">
+            <div class="item-header">
+                <h3>Margherita — Rs1500</h3>
+                <button class="toggle-btn" aria-expanded="true"><i class="fas fa-info-circle"></i></button>
+            </div>
+            <p class="ingredients">Ingredients: Tomato Sauce, Mozzarella, Basil</p>
+            <div class="details-section" id="margherita-details">
+                <p class="more-info-title">More about Margherita</p>
+                <ul>
+                    <li>Classic Italian pizza — fresh mozzarella and basil.</li>
+                    <li>Calories: 250 / slice</li>
+                    <li>Cook time: 8 minutes</li>
+                    <li>Recommended add-on: Extra Cheese</li>
+                </ul>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+        <!-- 2 -->
+        <div class="pizza-item">
+            <div class="item-header">
+                <h3>Pepperoni — Rs1600</h3>
+                <button class="toggle-btn" aria-expanded="false"><i class="fas fa-info-circle"></i></button>
+            </div>
+            <p class="ingredients">Ingredients: Tomato Sauce, Mozzarella, Pepperoni</p>
+            <div class="details-section" id="pepperoni-details">
+                 <p class="more-info-title">More about Pepperoni</p>
+                 <ul><li>Spicy sausage and extra cheese blend.</li></ul>
+            </div>
+        </div>
+        <div class="pizza-item">
+            <div class="item-header">
+                <h3>Veggie Delight — Rs1750</h3>
+                <button class="toggle-btn" aria-expanded="false"><i class="fas fa-info-circle"></i></button>
+            </div>
+            <p class="ingredients">Ingredients: Mozzarella, Bell Peppers, Onions, Olives, Corn</p>
+             <div class="details-section" id="veggie-details">
+                 <p class="more-info-title">More about Veggie Delight</p>
+                 <ul><li>A fresh and healthy garden mix.</li></ul>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+<!-- last -->
+ <section class="contact-feedback-section">
+    <h2 class="section-title-top">Contact and Feedback</h2>
+    <div class="content-wrapper">
+        <div class="contact-info-block">
+            <h3 class="block-title">Contact Us</h3>
+            <div class="contact-card">
+                <span class="card-icon phone-icon">:telephone_receiver:</span>
+                <span class="card-text">Phone: 0765678908</span>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon email-icon">:e-mail:</span>
+                <a href="mailto:order@pizzaworld.com" class="card-text">order@pizzaworld.com</a>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon website-icon">:globe_with_meridians:</span>
+                <a href="#" class="card-text">Visit Our Website</a>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon address-icon">:round_pushpin:</span>
+                <span class="card-text">Address: 123 Pizza Street, Food City</span>
+            </div>
+        </div>
+        <div class="feedback-form-block">
+            <div class="form-container">
+                <h3 class="block-title"><span class="icon">:speech_balloon:</span> Give Us Your Feedback</h3>
+                <form class="feedback-form">
+                    <fieldset class="input-group">
+                        <legend>Customer Information</legend>
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name" required>
+                        <label for="email">Your Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </fieldset>
+                    <fieldset class="input-group">
+                        <legend>Your Feedback</legend>
+                        <label for="comments">Comments:</label>
+                        <textarea id="comments" name="comments" required></textarea>
+                    </fieldset>
+                    <div class="rating-group">
+                        <p class="rating-label">Rate Us:</p>
+                        <div class="radio-options">
+                            <label><input type="radio" name="rating" value="good"> Good</label>
+                            <label><input type="radio" name="rating" value="average"> Average</label>
+                            <label><input type="radio" name="rating" value="poor"> Poor</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-button">Send Feedback</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+<!-- last -->
+ <section class="contact-feedback-section">
+    <h2 class="section-title-top">Contact and Feedback</h2>
+    <div class="content-wrapper">
+        <div class="contact-info-block">
+            <h3 class="block-title">Contact Us</h3>
+            <div class="contact-card">
+                <span class="card-icon phone-icon">:telephone_receiver:</span>
+                <span class="card-text">Phone: 0765678908</span>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon email-icon">:e-mail:</span>
+                <a href="mailto:order@pizzaworld.com" class="card-text">order@pizzaworld.com</a>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon website-icon">:globe_with_meridians:</span>
+                <a href="#" class="card-text">Visit Our Website</a>
+            </div>
+            <div class="contact-card">
+                <span class="card-icon address-icon">:round_pushpin:</span>
+                <span class="card-text">Address: 123 Pizza Street, Food City</span>
+            </div>
+        </div>
+        <div class="feedback-form-block">
+            <div class="form-container">
+                <h3 class="block-title"><span class="icon">:speech_balloon:</span> Give Us Your Feedback</h3>
+                <form class="feedback-form">
+                    <fieldset class="input-group">
+                        <legend>Customer Information</legend>
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name" required>
+                        <label for="email">Your Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </fieldset>
+                    <fieldset class="input-group">
+                        <legend>Your Feedback</legend>
+                        <label for="comments">Comments:</label>
+                        <textarea id="comments" name="comments" required></textarea>
+                    </fieldset>
+                    <div class="rating-group">
+                        <p class="rating-label">Rate Us:</p>
+                        <div class="radio-options">
+                            <label><input type="radio" name="rating" value="good"> Good</label>
+                            <label><input type="radio" name="rating" value="average"> Average</label>
+                            <label><input type="radio" name="rating" value="poor"> Poor</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="submit-button">Send Feedback</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+React
+
+Reply
+
+
+
+
+
+
+
+
+
+
+
+
+Message GKv
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
